@@ -1,12 +1,5 @@
 import books from "@/data/books";
-import GenreSection from "@/components/Section";
-
-const genres = [
-  { key: "novel", label: "📖 소설" },
-  { key: "essay", label: "✍️ 에세이" },
-  { key: "it", label: "💻 IT" },
-  { key: "poem", label: "🌸 시" },
-];
+import BookShelf from "@/components/BookShelf";
 
 export default function Home() {
   const readBooks = books.filter((book) => book.isRead);
@@ -39,13 +32,7 @@ export default function Home() {
         </p>
       )}
 
-      {genres.map((genre) => (
-        <GenreSection
-          key={genre.key}
-          label={genre.label}
-          books={books.filter((book) => book.genre === genre.key)}
-        />
-      ))}
+      <BookShelf books={books} />
     </main>
   );
 }

@@ -1,3 +1,5 @@
+import ReadButton from "./ReadButton";
+
 export default function BookCard({
   title,
   author,
@@ -15,7 +17,7 @@ export default function BookCard({
       </h3>
       <p className="author">{author}</p>
       <p className="stars">{stars}</p>
-      <p className="status">{isRead ? "✅ 다 읽음" : "📖 읽는 중"}</p>
+      <ReadButton initialRead={isRead} />
     </div>
   );
 }
