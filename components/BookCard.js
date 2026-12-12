@@ -1,6 +1,9 @@
-import ReadButton from "./ReadButton";
+import Link from "next/link";
+import ReadButton from "@/components/ReadButton";
+import LikeButton from "@/components/LikeButton";
 
 export default function BookCard({
+  id,
   title,
   author,
   rating = 0,
@@ -12,12 +15,15 @@ export default function BookCard({
   return (
     <div className="book-card">
       <h3>
-        {title}
+        <Link href={`/book/${id}`}>{title}</Link>
         {isBest && <span className="best">BEST</span>}
       </h3>
       <p className="author">{author}</p>
       <p className="stars">{stars}</p>
-      <ReadButton initialRead={isRead} />
+      <div className="card-actions">
+        <ReadButton initialRead={isRead} />
+        <LikeButton />
+      </div>
     </div>
   );
 }

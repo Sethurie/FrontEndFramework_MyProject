@@ -45,3 +45,34 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid #cfd6e2; border-radius: 8px; background: #fff;
 }
 .read-btn.done { background: #e9f7ee; border-color: #bfe3cb; }
+/* 버튼 */
+button:disabled { cursor: not-allowed; opacity: 0.5; }
+.card-actions { display: flex; gap: 6px; margin-top: 10px; }
+.like_btn { padding: 6px 10px; border: 1px solid #dde3ee; border-radius: 8px; background: #fff; }
+.retry-btn {
+  padding: 6px 14px; border: none; border-radius: 8px;
+  background: #2563eb; color: #fff; font-weight: 700;
+}
+
+/* 공통 헤더 */
+.site-header {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 14px 16px;
+  border-bottom: 1px solid #dde3ee;
+}
+.site-header a { color: #222; text-decoration: none; }
+.site-header .logo { font-size: 20px; font-weight: 800; }
+.site-header nav { display: flex; gap: 16px; }
+.site-header nav a:hover { color: #2563eb; }
+
+/* 상세 페이지 */
+.book-card h3 a { color: inherit; text-decoration: none; }
+.book-card h3 a:hover { text-decoration: underline; }
+.back { color: #2563eb; text-decoration: none; font-weight: 700; }
+.detail {
+  background: #fff; border: 1px solid #dde3ee; border-radius: 16px;
+  padding: 28px; margin-top: 16px; text-align: center;
+}
+.detail-emoji { font-size: 72px; }
+.detail h1 { margin: 8px 0; }
+.loading { text-align: center; padding: 60px 0; color: #2563eb; font-weight: 700; }

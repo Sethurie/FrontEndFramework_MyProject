@@ -1,7 +1,9 @@
-import books from "@/data/books";
+import { getBooks } from "./api/books/lib/book";
 import BookShelf from "@/components/BookShelf";
 
-export default function Home() {
+export default async function Home() {
+  const books = await getBooks();
+
   const readBooks = books.filter((book) => book.isRead);
   const percent = Math.round((readBooks.length / books.length) * 100);
 
